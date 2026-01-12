@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carta · Bar La Piscina</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: "Times New Roman", Georgia, serif;
+    background: #f7f0cf;
+    color: #3b4a1f;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 40px 30px;
+    border: 4px solid #c40000;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 6px;
+    font-size: 44px;
+    margin-bottom: 40px;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    color: #c40000;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #c40000;
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.menu-table th {
+    text-align: right;
+    font-weight: bold;
+    padding-bottom: 10px;
+    font-size: 16px;
+}
+
+.menu-table td {
+    padding: 6px 4px;
+    vertical-align: top;
+    font-size: 18px;
+}
+
+.menu-table td.name {
+    width: 65%;
+}
+
+.menu-table td.price {
+    width: 12%;
+    text-align: right;
+}
+
+.note {
+    margin: 35px auto;
+    text-align: center;
+    font-size: 17px;
+    max-width: 700px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+@media (max-width: 800px) {
+    .columns {
+        grid-template-columns: 1fr;
+    }
+    h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>PAPELONES</h1>
+
+<table class="menu-table">
+<tr><th></th><th>Tapa</th><th>1/2</th><th>Ración</th></tr>
+<tr><td class="name">Anchoa con tomate</td><td class="price">1.50/u</td><td></td><td></td></tr>
+<tr><td class="name">Boquerones en vinagre</td><td class="price">2</td><td class="price">4</td><td class="price">8</td></tr>
+<tr><td class="name">Lomo de Orza</td><td class="price">2.50</td><td class="price">5</td><td></td></tr>
+<tr><td class="name">Chicharrones de Cádiz</td><td class="price">3</td><td class="price">6</td><td class="price">9</td></tr>
+<tr><td class="name">Queso Viejo o Payoyo</td><td class="price">2.50</td><td class="price">5</td><td class="price">10</td></tr>
+<tr><td class="name">Jamón Ibérico de Bellota</td><td class="price">5</td><td class="price">10</td><td class="price">15</td></tr>
+<tr><td class="name">Salchichón Ibérico de Bellota</td><td class="price">2.50</td><td class="price">5</td><td class="price">10</td></tr>
+<tr><td class="name">Chorizo Ibérico de Bellota</td><td class="price">2.50</td><td class="price">5</td><td class="price">10</td></tr>
+<tr><td class="name">Caña de lomo 50% Ibérica</td><td class="price">2.50</td><td class="price">5</td><td class="price">10</td></tr>
+<tr><td class="name">Gamba de Huelva cocida</td><td class="price">S.M.</td><td class="price">S.M.</td><td class="price">S.M.</td></tr>
+</table>
+
+<div class="note">
+Servir en papelón es volver a las tabernas de Andalucía, donde lo importante era el producto y la compañía.
+</div>
+
+<div class="columns">
+
+<div>
+<div class="section">
+<div class="section-title">Entrantes</div>
+<table class="menu-table">
+<tr><td class="name">Ensaladilla de langostinos</td><td class="price">3</td><td class="price">8</td></tr>
+<tr><td class="name">Picadillo libanés</td><td class="price">2.50</td><td class="price">7</td></tr>
+<tr><td class="name">Papas bravas</td><td class="price">3</td><td class="price">9</td></tr>
+<tr><td class="name">Papas arrieras</td><td></td><td class="price">10</td></tr>
+</table>
+</div>
+
+<div class="section">
+<div class="section-title">Pa’ mojar</div>
+<table class="menu-table">
+<tr><td class="name">Solomillo al whiskey</td><td class="price">3</td><td class="price">9</td></tr>
+<tr><td class="name">Solomillo en salsa cabrales</td><td class="price">3</td><td class="price">9</td></tr>
+<tr><td class="name">Carne en salsa</td><td class="price">2.50</td><td class="price">8</td></tr>
+<tr><td class="name">Costillas de cerdo</td><td class="price">2.50</td><td class="price">8</td></tr>
+<tr><td class="name">Alcachofas a la montillana</td><td class="price">2.50</td><td class="price">8</td></tr>
+</table>
+</div>
+
+<div class="section">
+<div class="section-title">Fritos</div>
+<table class="menu-table">
+<tr><td class="name">Gyozas fritas</td><td class="price">3</td><td class="price">9</td></tr>
+<tr><td class="name">Croquetas de jamón</td><td class="price">2.50</td><td class="price">10</td></tr>
+<tr><td class="name">Choco frito</td><td class="price">3</td><td class="price">13</td></tr>
+<tr><td class="name">Pez araña en adobo</td><td class="price">3.50</td><td class="price">14</td></tr>
+<tr><td class="name">San Jacobo casero</td><td></td><td class="price">8</td></tr>
+</table>
+</div>
+</div>
+
+<div>
+<div class="section">
+<div class="section-title">De grill</div>
+<table class="menu-table">
+<tr><td class="name">Oreja a la plancha</td><td class="price">3</td><td class="price">10</td></tr>
+<tr><td class="name">Criollo al grill</td><td class="price">3.50</td><td></td></tr>
+<tr><td class="name">Lagartito</td><td class="price">3.50</td><td class="price">12</td></tr>
+<tr><td class="name">Presa ibérica</td><td class="price">4.50</td><td class="price">18</td></tr>
+<tr><td class="name">Solomillo de ternera</td><td></td><td class="price">24</td></tr>
+<tr><td class="name">Entraña macerada</td><td></td><td class="price">12</td></tr>
+</table>
+</div>
+
+<div class="section">
+<div class="section-title">Entre panes</div>
+<table class="menu-table">
+<tr><td class="name">Hamburguesa “La simple”</td><td class="price">10</td></tr>
+<tr><td class="name">Brioche de deshilachado</td><td class="price">4</td></tr>
+<tr><td class="name">Montadito de pringá</td><td class="price">3</td></tr>
+<tr><td class="name">Montadito de chicharrón de Cádiz</td><td class="price">4</td></tr>
+<tr><td class="name">Montadito de lomo</td><td class="price">2.50</td></tr>
+</table>
+</div>
+
+<div class="section">
+<div class="section-title">Postres caseros</div>
+<table class="menu-table">
+<tr><td class="name">Pan de mono</td><td class="price">5</td></tr>
+<tr><td class="name">Chemisú</td><td class="price">5</td></tr>
+<tr><td class="name">Cheesybrown</td><td class="price">5</td></tr>
+</table>
+</div>
+</div>
+
+</div>
+</div>
+</body>
+</html>
